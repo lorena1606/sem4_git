@@ -1,1 +1,5 @@
-Archivo para GitHub
+##Seccion de contacto
+Nombre: 
+Numero: 
+
+Detalles: Por favor, envíe su consulta a info@ejemplo.com. Responderemos en 24 horas.
